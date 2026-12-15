@@ -9,10 +9,10 @@
 </style>
 </head>
 <body>
-<header class="mast"><div class="wrap"><div class="brand"><span class="brandmark" aria-hidden="true"><i></i><i></i><i></i><i></i></span>TableFlow</div><div class="tagline">Restaurant operations</div></div></header>
+<header class="mast"><div class="wrap"><div class="brand">TableFlow</div><div class="tagline">Restaurant operations</div></div></header>
 <section class="controls" aria-label="Demo controls"><div class="wrap"><div class="rolebox"><span class="label">Demo role</span><div class="switch" role="group" aria-label="Role"><button data-role="Waiter" aria-pressed="true">Waiter</button><button data-role="Bartender" aria-pressed="false">Bartender</button><button data-role="Manager" aria-pressed="false">Manager</button></div><label id="waiterLabel" class="sr" for="waiter">Waiter</label><select id="waiter" aria-labelledby="waiterLabel"></select></div><div class="timebox"><span id="date">Today · single-day demo</span><button class="button small" id="reset">Reset demo</button></div></div></section>
 <main class="wrap" id="main"><div class="heading hero"><div><p class="eyebrow" id="workspace"></p><h1 id="title"></h1><p class="sub" id="lead"></p></div><div class="metric" id="metric"></div></div><div role="status" aria-live="polite" id="notice" hidden></div><div id="content"></div><details class="panel audit" id="auditPanel"><summary id="auditTitle">Activity</summary><ol id="audit"></ol></details></main>
-<footer><div class="wrap">Interactive classroom prototype · Single browser session · Cash amounts are simulated, with no payment processing.</div></footer>
+
 <dialog id="resetDialog"><h2>Reset the demonstration?</h2><p>The sample menu, employees, orders and cash records will return to their original state.</p><div class="dialogactions"><button class="button" id="keep" autofocus>Keep session</button><button class="button primary" id="confirmReset">Reset demo</button></div></dialog>
 <script>
 'use strict';
